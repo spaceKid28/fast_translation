@@ -1,0 +1,25 @@
+<!-- file: `public/index.html` -->
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Airport Delays</title>
+    <style>
+        .box { border-radius:8px; padding:18px; width:260px; box-shadow:4px 6px 8px rgba(0,0,0,0.3); }
+        label { display:block; margin-bottom:8px; font-weight:700; }
+        input[type="text"] { width:100px; }
+    </style>
+</head>
+<body>
+<div class="box" style="margin:40px auto;">
+    <form method="get" action="/delays.html">
+        <label>Origin:
+            <input name="origin_name" type="text" placeholder="ORD" required />
+        </label>
+        <div style="text-align:center;">
+            <button type="submit">Submit</button>
+        </div>
+    </form>
+</div>
+</body>
+</html>

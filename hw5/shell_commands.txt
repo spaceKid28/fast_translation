@@ -1,0 +1,10 @@
+hbase shell
+create 'belincoln_hw51_airport_delays', 'delay'
+
+beeline -u 'jdbc:hive2://localhost:10000/default' -n hadoop -f
+
+beeline -u 'jdbc:hive2://localhost:10000/default' -n hadoop -f hw51_redo.hql
+
+scan 'belincoln_hw51_airport_delays', {LIMIT => 10} // Use this to look at table
+
+node app.js 3000 http://ec2-44-201-161-20.compute-1.amazonaws.com:8070/

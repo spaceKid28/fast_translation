@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="BSP: scala-library-2.13.16" external-system-id="BSP">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.sdkman/candidates/scala/current/maven2/org/scala-lang/scala-library/2.13.16/scala-library-2.13.16.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
